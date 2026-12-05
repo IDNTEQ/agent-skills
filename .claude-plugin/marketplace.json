@@ -1,0 +1,15 @@
+{
+  "name": "idnteq",
+  "description": "IDNTEQ tools for AI agents: EMV and payments (idnteq.net), SIM and eSIM (simprobe.com), SMPP and SIP (telcobench.com).",
+  "owner": {
+    "name": "IDNTEQ",
+    "url": "https://idnteq.net/"
+  },
+  "plugins": [
+    {
+      "name": "idnteq-tools",
+      "source": "./plugins/idnteq-tools",
+      "description": "Three skills that run the IDNTEQ, SimProbe and TelcoBench tools locally (EMV, SIM/eSIM, SMPP/SIP), plus the hosted IDNTEQ MCP server."
+    }
+  ]
+}

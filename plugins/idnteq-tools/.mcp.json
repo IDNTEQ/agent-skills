@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "idnteq": {
+      "type": "http",
+      "url": "https://api.idnteq.net/mcp"
+    }
+  }
+}

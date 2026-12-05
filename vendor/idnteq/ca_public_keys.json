@@ -1,0 +1,295 @@
+[
+  {
+    "network": "Mastercard",
+    "rid": "A000000004",
+    "index": "06",
+    "size": 1984,
+    "exponent": "03",
+    "modulus": "CB26FC830B43785B2BCE37C81ED334622F9622F4C89AAE641046B2353433883F307FB7C974162DA72F7A4EC75D9D657336865B8D3023D3D645667625C9A07A6B7A137CF0C64198AE38FC238006FB2603F41F4F3BB9DA1347270F2F5D8C606E420958C5F7D50A71DE30142F70DE468889B5E3A08695B938A50FC980393A9CBCE44AD2D64F630BB33AD3F5F5FD495D31F37818C1D94071342E07F1BEC2194F6035BA5DED3936500EB82DFDA6E8AFB655B1EF3D0D7EBF86B66DD9F29F6B1D324FE8B26CE38AB2013DD13F611E7A594D675C4432350EA244CC34F3873CBA06592987A1D7E852ADC22EF5A2EE28132031E48F74037E3B34AB747F",
+    "sha1": "F910A1504D5FFB793D94F3B500765E1ABCAD72D9",
+    "status": "production",
+    "expiry": "2035-12-31",
+    "sources": [
+      {
+        "url": "https://docs.worldpay.com/assets/pdf/EMVNetworkKeys_Production2.pdf",
+        "document": "Worldpay, EMV Network Keys: Production",
+        "date": "2025 (change log 10.2.25)"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hps/Moby-5500-Config/main/provisionProd.json",
+        "document": "Heartland Moby 5500 terminal configuration, PROD"
+      },
+      {
+        "url": "https://www.eftlab.com/knowledge-base/list-of-ca-public-keys",
+        "document": "EFTlab, List of CA public keys"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Proxmark/proxmark3/master/client/emv/capk.txt",
+        "document": "Proxmark3, client/emv/capk.txt"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "network": "Mastercard",
+    "rid": "A000000004",
+    "index": "EF",
+    "size": 1984,
+    "exponent": "03",
+    "modulus": "A191CB87473F29349B5D60A88B3EAEE0973AA6F1A082F358D849FDDFF9C091F899EDA9792CAF09EF28F5D22404B88A2293EEBBC1949C43BEA4D60CFD879A1539544E09E0F09F60F065B2BF2A13ECC705F3D468B9D33AE77AD9D3F19CA40F23DCF5EB7C04DC8F69EBA565B1EBCB4686CD274785530FF6F6E9EE43AA43FDB02CE00DAEC15C7B8FD6A9B394BABA419D3F6DC85E16569BE8E76989688EFEA2DF22FF7D35C043338DEAA982A02B866DE5328519EBBCD6F03CDD686673847F84DB651AB86C28CF1462562C577B853564A290C8556D818531268D25CC98A4CC6A0BDFFFDA2DCCA3A94C998559E307FDDF915006D9A987B07DDAEB3B",
+    "sha1": "21766EBB0EE122AFB65D7845B73DB46BAB65427A",
+    "status": "test",
+    "expiry": "2035-12-31",
+    "sources": [
+      {
+        "url": "https://docs.worldpay.com/assets/pdf/EMVNetworkKeys_Test2.pdf",
+        "document": "Worldpay, EMV Network Keys: Test",
+        "date": "2025 (change log 10.2.25)"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hps/Moby-5500-Config/main/provisionTest.json",
+        "document": "Heartland Moby 5500 terminal configuration, DEV (test)"
+      },
+      {
+        "url": "https://www.eftlab.com/knowledge-base/list-of-ca-public-keys",
+        "document": "EFTlab, List of CA public keys"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Proxmark/proxmark3/master/client/emv/capk.txt",
+        "document": "Proxmark3, client/emv/capk.txt"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "network": "Mastercard",
+    "rid": "A000000004",
+    "index": "F5",
+    "size": 1984,
+    "exponent": "010001",
+    "modulus": "A6E6FB72179506F860CCCA8C27F99CECD94C7D4F3191D303BBEE37481C7AA15F233BA755E9E4376345A9A67E7994BDC1C680BB3522D8C93EB0CCC91AD31AD450DA30D337662D19AC03E2B4EF5F6EC18282D491E19767D7B24542DFDEFF6F62185503532069BBB369E3BB9FB19AC6F1C30B97D249EEE764E0BAC97F25C873D973953E5153A42064BBFABFD06A4BB486860BF6637406C9FC36813A4A75F75C31CCA9F69F8DE59ADECEF6BDE7E07800FCBE035D3176AF8473E23E9AA3DFEE221196D1148302677C720CFE2544A03DB553E7F1B8427BA1CC72B0F29B12DFEF4C081D076D353E71880AADFF386352AF0AB7B28ED49E1E672D11F9",
+    "sha1": "C2239804C8098170BE52D6D5D4159E81CE8466BF",
+    "status": "test",
+    "sources": [
+      {
+        "url": "https://www.eftlab.com/knowledge-base/list-of-ca-public-keys",
+        "document": "EFTlab, List of CA public keys"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Proxmark/proxmark3/master/client/emv/capk.txt",
+        "document": "Proxmark3, client/emv/capk.txt"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "network": "Mastercard",
+    "rid": "A000000004",
+    "index": "F6",
+    "size": 1792,
+    "exponent": "03",
+    "modulus": "A25A6BD783A5EF6B8FB6F83055C260F5F99EA16678F3B9053E0F6498E82C3F5D1E8C38F13588017E2B12B3D8FF6F50167F46442910729E9E4D1B3739E5067C0AC7A1F4487E35F675BC16E233315165CB142BFDB25E301A632A54A3371EBAB6572DEEBAF370F337F057EE73B4AE46D1A8BC4DA853EC3CC12C8CBC2DA18322D68530C70B22BDAC351DD36068AE321E11ABF264F4D3569BB71214545005558DE26083C735DB776368172FE8C2F5C85E8B5B890CC682911D2DE71FA626B8817FCCC08922B703869F3BAEAC1459D77CD85376BC36182F4238314D6C4212FBDD7F23D3",
+    "sha1": "502909ED545E3C8DBD00EA582D0617FEE9F6F684",
+    "status": "test",
+    "sources": [
+      {
+        "url": "https://www.eftlab.com/knowledge-base/list-of-ca-public-keys",
+        "document": "EFTlab, List of CA public keys"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Proxmark/proxmark3/master/client/emv/capk.txt",
+        "document": "Proxmark3, client/emv/capk.txt"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "network": "Visa",
+    "rid": "A000000003",
+    "index": "09",
+    "size": 1984,
+    "exponent": "03",
+    "modulus": "9D912248DE0A4E39C1A7DDE3F6D2588992C1A4095AFBD1824D1BA74847F2BC4926D2EFD904B4B54954CD189A54C5D1179654F8F9B0D2AB5F0357EB642FEDA95D3912C6576945FAB897E7062CAA44A4AA06B8FE6E3DBA18AF6AE3738E30429EE9BE03427C9D64F695FA8CAB4BFE376853EA34AD1D76BFCAD15908C077FFE6DC5521ECEF5D278A96E26F57359FFAEDA19434B937F1AD999DC5C41EB11935B44C18100E857F431A4A5A6BB65114F174C2D7B59FDF237D6BB1DD0916E644D709DED56481477C75D95CDD68254615F7740EC07F330AC5D67BCD75BF23D28A140826C026DBDE971A37CD3EF9B8DF644AC385010501EFC6509D7A41",
+    "sha1": "1FF80A40173F52D7D27E0F26A146A1C8CCB29046",
+    "status": "production",
+    "expiry": "2034-12-31",
+    "sources": [
+      {
+        "url": "https://docs.worldpay.com/assets/pdf/EMVNetworkKeys_Production2.pdf",
+        "document": "Worldpay, EMV Network Keys: Production",
+        "date": "2025 (change log 10.2.25)"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hps/Moby-5500-Config/main/provisionProd.json",
+        "document": "Heartland Moby 5500 terminal configuration, PROD"
+      },
+      {
+        "url": "https://www.eftlab.com/knowledge-base/list-of-ca-public-keys",
+        "document": "EFTlab, List of CA public keys"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Proxmark/proxmark3/master/client/emv/capk.txt",
+        "document": "Proxmark3, client/emv/capk.txt"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "network": "Visa",
+    "rid": "A000000003",
+    "index": "89",
+    "size": 1536,
+    "exponent": "03",
+    "modulus": "E5E195705CE61A0672B8367E7A51713927A04289EA308328FAD28071ECEAE889B3C4F29AC3BDE46772B00D42FD05F27228820F2693990F81B0F6928E240D957EC4484354CD5E5CA9092B444741A0394D3476651232474A9B87A961DA8DD96D90F036E9B3C52FB09766BDA4D6BC3BDADBC89122B74068F8FA04026C5FA8EF398BC3AB3992A87F6A785CC779BA99F170956623D67A18EB8324263D626BE85BFF77B8B981C0A3F7849C4F3D8E20542955D19128198547B47AE34DF67F28BE433F33",
+    "sha1": "7170850B97F83952045CF9CA8B7612DFEB69E9EF",
+    "status": "unknown",
+    "sources": [
+      {
+        "url": "https://www.eftlab.com/knowledge-base/list-of-ca-public-keys",
+        "document": "EFTlab, List of CA public keys"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "network": "Visa",
+    "rid": "A000000003",
+    "index": "94",
+    "size": 1984,
+    "exponent": "03",
+    "modulus": "ACD2B12302EE644F3F835ABD1FC7A6F62CCE48FFEC622AA8EF062BEF6FB8BA8BC68BBF6AB5870EED579BC3973E121303D34841A796D6DCBC41DBF9E52C4609795C0CCF7EE86FA1D5CB041071ED2C51D2202F63F1156C58A92D38BC60BDF424E1776E2BC9648078A03B36FB554375FC53D57C73F5160EA59F3AFC5398EC7B67758D65C9BFF7828B6B82D4BE124A416AB7301914311EA462C19F771F31B3B57336000DFF732D3B83DE07052D730354D297BEC72871DCCF0E193F171ABA27EE464C6A97690943D59BDABB2A27EB71CEEBDAFA1176046478FD62FEC452D5CA393296530AA3F41927ADFE434A2DF2AE3054F8840657A26E0FC617",
+    "sha1": "C4A3C43CCF87327D136B804160E47D43B60E6E0F",
+    "status": "test",
+    "expiry": "2033-12-31",
+    "sources": [
+      {
+        "url": "https://docs.worldpay.com/assets/pdf/EMVNetworkKeys_Test2.pdf",
+        "document": "Worldpay, EMV Network Keys: Test",
+        "date": "2025 (change log 10.2.25)"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hps/Moby-5500-Config/main/provisionTest.json",
+        "document": "Heartland Moby 5500 terminal configuration, DEV (test)"
+      },
+      {
+        "url": "https://www.eftlab.com/knowledge-base/list-of-ca-public-keys",
+        "document": "EFTlab, List of CA public keys"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Proxmark/proxmark3/master/client/emv/capk.txt",
+        "document": "Proxmark3, client/emv/capk.txt"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "network": "Discover",
+    "rid": "A000000152",
+    "index": "05",
+    "size": 1984,
+    "exponent": "03",
+    "modulus": "E1200E9F4428EB71A526D6BB44C957F18F27B20BACE978061CCEF23532DBEBFAF654A149701C14E6A2A7C2ECAC4C92135BE3E9258331DDB0967C3D1D375B996F25B77811CCCC06A153B4CE6990A51A0258EA8437EDBEB701CB1F335993E3F48458BC1194BAD29BF683D5F3ECB984E31B7B9D2F6D947B39DEDE0279EE45B47F2F3D4EEEF93F9261F8F5A571AFBFB569C150370A78F6683D687CB677777B2E7ABEFCFC8F5F93501736997E8310EE0FD87AFAC5DA772BA277F88B44459FCA563555017CD0D66771437F8B6608AA1A665F88D846403E4C41AFEEDB9729C2B2511CFE228B50C1B152B2A60BBF61D8913E086210023A3AA499E423",
+    "sha1": "12BCD407B6E627A750FDF629EE8C2C9CC7BA636A",
+    "status": "production",
+    "expiry": "2034-12-31",
+    "sources": [
+      {
+        "url": "https://docs.worldpay.com/assets/pdf/EMVNetworkKeys_Production2.pdf",
+        "document": "Worldpay, EMV Network Keys: Production",
+        "date": "2025 (change log 10.2.25)"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hps/Moby-5500-Config/main/provisionProd.json",
+        "document": "Heartland Moby 5500 terminal configuration, PROD"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "network": "Discover",
+    "rid": "A000000152",
+    "index": "E2",
+    "size": 1984,
+    "exponent": "03",
+    "modulus": "B303169291494ED69263243D1A617A15F943413D2ECFF0A98292884D15826B494E7925A087BC1FE54FCA44DAACB0A91A8F384F1AA9189F5EC7B15211C66129E2640A75313D584C6A992E04521B70E25DB49E35E65959F136ACE71602C954EB83E4223BECCD5DFF089AF5A5B444BF914463EF855E6DD642EBC6CA6CE662AFCA3DFFA32A44AB0D0C8CE1DBCEFFCA56CEBE31BDDCCB9DBD1C3BD00C099BBFBEEADC2672B809AFFDF2D1571AA4CC8AF96D41B0CF72369CEF6B15AED7930E21CC95AD32EEEB55210800942CDF82DB5B3B3B4896B15D1899114ED33DA43900B6DAF941BBD69431E83BE4D01E4FC36922C497E9F370309D51D66707",
+    "sha1": "A909A666626FBB98AF33020E4C5911ACA52BF8EA",
+    "status": "unknown",
+    "sources": [
+      {
+        "url": "https://www.eftlab.com/knowledge-base/list-of-ca-public-keys",
+        "document": "EFTlab, List of CA public keys"
+      },
+      {
+        "url": "https://docs.rs/crate/emv/0.1.1/source/capk.toml",
+        "document": "Rust emv crate 0.1.1, capk.toml"
+      }
+    ],
+    "lastVerified": "2026-11-30",
+    "quarantine": "No source checked lists this modulus under the Discover RID A000000152. EFTlab and the Rust emv crate list the same modulus as index E2 of RID A000000494, with checksum 589D31C994A3720AB01292353FC45DDB46CF88B5, which is correct for that RID; the checksum stored here is correct only because it was computed with A000000152."
+  },
+  {
+    "network": "Discover",
+    "rid": "A000000152",
+    "index": "5D",
+    "size": 1984,
+    "exponent": "03",
+    "modulus": "AD938EA9888E5155F8CD272749172B3A8C504C17460EFA0BED7CBC5FD32C4A80FD810312281B5A35562800CDC325358A9639C501A537B7AE43DF263E6D232B811ACDB6DDE979D55D6C911173483993A423A0A5B1E1A70237885A241B8EEBB5571E2D32B41F9CC5514DF83F0D69270E109AF1422F985A52CCE04F3DF269B795155A68AD2D6B660DDCD759F0A5DA7B64104D22C2771ECE7A5FFD40C774E441379D1132FAF04CDF55B9504C6DCE9F61776D81C7C45F19B9EFB3749AC7D486A5AD2E781FA9D082FB2677665B99FA5F1553135A1FD2A2A9FBF625CA84A7D736521431178F13100A2516F9A43CE095B032B886C7A6AB126E203BE7",
+    "sha1": "B51EC5F7DE9BB6D8BCE8FB5F69BA57A04221F39B",
+    "status": "test",
+    "expiry": "2034-12-31",
+    "sources": [
+      {
+        "url": "https://docs.worldpay.com/assets/pdf/EMVNetworkKeys_Test2.pdf",
+        "document": "Worldpay, EMV Network Keys: Test",
+        "date": "2025 (change log 10.2.25)"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/hps/Moby-5500-Config/main/provisionTest.json",
+        "document": "Heartland Moby 5500 terminal configuration, DEV (test)"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "network": "Mastercard",
+    "rid": "A000000004",
+    "index": "02",
+    "size": 1536,
+    "exponent": "03",
+    "modulus": "A99A6D3E071889ED9E3A0C391C69B0B804FC160B2B4BDD570C92DD5A0F45F53E8621F7C96C40224266735E1EE1B3C06238AE35046320FD8E81F8CEB3F8B4C97B940930A3AC5E790086DAD41A6A4F5117BA1CE2438A51AC053EB002AED866D2C458FD73359021A12029A0C043045C11664FE0219EC63C10BF2155BB2784609A106421D45163799738C1C30909BB6C6FE52BBB76397B9740CE064A613FF8411185F08842A423EAD20EDFFBFF1CD6C3FE0C9821479199C26D8572CC8AFFF087A9C3",
+    "sha1": "33408B96C814742AD73536C72F0926E4471E8E47",
+    "status": "test",
+    "sources": [
+      {
+        "url": "https://www.eftlab.com/knowledge-base/list-of-ca-public-keys",
+        "document": "EFTlab, List of CA public keys"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Proxmark/proxmark3/master/client/emv/capk.txt",
+        "document": "Proxmark3, client/emv/capk.txt"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  },
+  {
+    "network": "Mastercard",
+    "rid": "A000000004",
+    "index": "F9",
+    "size": 1536,
+    "exponent": "03",
+    "modulus": "A99A6D3E071889ED9E3A0C391C69B0B804FC160B2B4BDD570C92DD5A0F45F53E8621F7C96C40224266735E1EE1B3C06238AE35046320FD8E81F8CEB3F8B4C97B940930A3AC5E790086DAD41A6A4F5117BA1CE2438A51AC053EB002AED866D2C458FD73359021A12029A0C043045C11664FE0219EC63C10BF2155BB2784609A106421D45163799738C1C30909BB6C6FE52BBB76397B9740CE064A613FF8411185F08842A423EAD20EDFFBFF1CD6C3FE0C9821479199C26D8572CC8AFFF087A9C3",
+    "sha1": "336712DCC28554809C6AA9B02358DE6F755164DB",
+    "status": "test",
+    "sources": [
+      {
+        "url": "https://www.eftlab.com/knowledge-base/list-of-ca-public-keys",
+        "document": "EFTlab, List of CA public keys"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Proxmark/proxmark3/master/client/emv/capk.txt",
+        "document": "Proxmark3, client/emv/capk.txt"
+      }
+    ],
+    "lastVerified": "2026-11-30"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "name": "idnteq-agent-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent Skills for the IDNTEQ, SimProbe and TelcoBench tools: EMV, SIM/eSIM, SMPP and SIP, run locally from bundled Node scripts.",
+  "license": "MIT",
+  "author": "IDNTEQ",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node build/build.mjs",
+    "zip": "node build/zip.mjs",
+    "test": "node --test",
+    "check": "node build/build.mjs --check && node --test",
+    "release": "node build/build.mjs && node --test && node build/zip.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2"
+  }
+}

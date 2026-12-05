@@ -1,0 +1,15 @@
+{
+  "name": "idnteq-tools",
+  "displayName": "IDNTEQ tools",
+  "version": "0.1.0",
+  "description": "EMV and payments, SIM and eSIM, SMPP and SIP tools from idnteq.net, simprobe.com and telcobench.com, as Agent Skills that run locally, plus the hosted IDNTEQ MCP server.",
+  "author": {
+    "name": "IDNTEQ",
+    "url": "https://idnteq.net/"
+  },
+  "homepage": "https://idnteq.net/agents/",
+  "repository": "https://github.com/IDNTEQ/agent-skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://idnteq.net/privacy/",
+  "keywords": ["emv", "payments", "tlv", "apdu", "tr-31", "dukpt", "iso8583", "sim", "esim", "iccid", "imsi", "smpp", "sip", "sdp", "sms"]
+}
